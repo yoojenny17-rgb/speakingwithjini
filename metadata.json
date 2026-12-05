@@ -1,0 +1,6 @@
+{
+  "name": "Jini English Speaking Studio",
+  "description": "Warm 80s retro pastel speaking studio where elementary students record English missions and Teacher Jini provides personalized feedback.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

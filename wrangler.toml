@@ -1,0 +1,17 @@
+# Cloudflare Pages configuration for Jini English Speaking Studio
+# Bindings can also be configured directly in Cloudflare Dashboard -> Pages -> Settings -> Bindings
+
+name = "jini-english-speaking-studio"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "dist"
+
+# D1 Database binding (Variable name MUST be: DB)
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "jini-studio-db"
+# database_id = "YOUR_D1_DATABASE_ID"
+
+# R2 Bucket binding (Variable name MUST be: AUDIO_BUCKET)
+# [[r2_buckets]]
+# binding = "AUDIO_BUCKET"
+# bucket_name = "jini-studio-audio"
